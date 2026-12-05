@@ -1,0 +1,6 @@
+{
+  "name": "BLOOME — Giliranmu Mekar.",
+  "description": "Toko online buket bunga, buket uang, buket snack, dan buket buah BLOOME dengan fitur Create Your Bloome dan pemesanan WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
